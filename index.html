@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Omkar Sachin Kusumade - Computer Science Student and Web Developer Portfolio">
+  <title>Omkar Sachin Kusumade | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Omkar<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Omkar Sachin<br><span>Kusumade</span></h1>
+        <h2>Computer Science Student <i>·</i> Web Developer</h2>
+        <p class="intro">I enjoy learning new technologies and building clean, useful and user-friendly applications.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/kusumadeomkar1-coder" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <span>·</span><a href="mailto:kusumadeomkar1@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Developer illustration">
+        <div class="card-top"><span></span><span></span><span></span></div>
+        <div class="code-mark">&lt;/&gt;</div>
+        <p class="card-label">BUILD · LEARN · CREATE</p>
+        <div class="code-line long"></div><div class="code-line medium"></div>
+        <div class="code-line short"></div><div class="code-line medium"></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-text">I am a Computer Science student at New Satara College of BCA, Pandharpur. I am interested in web development and software development. I like turning ideas into practical projects and continuously improving my technical skills.</p>
+        <div class="info-grid">
+          <div><span>Education</span><strong>BCA Student</strong></div>
+          <div><span>College</span><strong>New Satara College, Pandharpur</strong></div>
+          <div><span>Focus</span><strong>Web & App Development</strong></div>
+          <div><span>Location</span><strong>Maharashtra, India</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2 class="section-title">My Skills</h2>
+      <p class="section-subtitle">Technologies I use while learning and building projects.</p>
+      <div class="skills-grid">
+        <div class="skill">Python</div><div class="skill">Java</div><div class="skill">HTML</div>
+        <div class="skill">CSS</div><div class="skill">JavaScript</div><div class="skill">Django</div>
+        <div class="skill">SQL</div><div class="skill">Dart</div><div class="skill">Flutter</div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-subtitle">A selection of projects I have worked on.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3>Student System</h3>
+            <p>A Django-based student management project for organizing student-related information.</p>
+            <div class="tags"><span>Python</span><span>Django</span><span>SQLite</span></div>
+            <a href="https://github.com/kusumadeomkar1-coder/student_system" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3>My Django Project</h3>
+            <p>A web development project built using Django and Python.</p>
+            <div class="tags"><span>Python</span><span>Django</span><span>HTML/CSS</span></div>
+            <a href="https://github.com/kusumadeomkar1-coder/my_django_project" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03</div>
+            <h3>MahaShiv Seeds App</h3>
+            <p>A Flutter and Firebase-based shop management application for seeds and fertilizers.</p>
+            <div class="tags"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+            <span class="project-note">In development</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">Have a project idea or want to connect? Feel free to reach out.</p>
+      <a class="contact-email" href="mailto:kusumadeomkar1@gmail.com">kusumadeomkar1@gmail.com</a>
+      <div class="hero-actions centered">
+        <a class="btn btn-primary" href="mailto:kusumadeomkar1@gmail.com">Send Email</a>
+        <a class="btn btn-outline" href="https://github.com/kusumadeomkar1-coder" target="_blank" rel="noreferrer">GitHub Profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><span>© <span id="year"></span> Omkar Sachin Kusumade</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
